@@ -1,0 +1,3 @@
+fastapi[standard]
+pyodbc
+pydantic-settings
